@@ -15,6 +15,7 @@ C1请求
 passport.auth: 验证是否登录
 
 passport.user:UserModel: 自动登录当前用户
-`UserModel extends Illuminate\Contracts\Auth\Authenticatable`
+`UserModel implements Illuminate\Contracts\Auth\Authenticatable,CrCms\Foundation\Sso\Client\Contracts\PassportUserContract`
+
 
 
