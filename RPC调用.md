@@ -51,7 +51,15 @@
 ### 调用方法
 
 ```
-$this->app->make(Rpc::class)->call('user','/b/c',['x'=>1]);
+$rpc = $this->app->make(Rpc::class);
+$data = $rpc->call('user','/b/c',['x'=>1]);
+dump($data) //object类型数据
+dump($rpc->getData())//
+dump($rpc->object) // 如果data参数有存在
+//当前client获取
+$rpc->getClient();
+//获取http驱动状态码
+$rpc->getClient()->getStatusCode();
 ```
 
 ### 支持的类型
