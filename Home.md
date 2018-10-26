@@ -1,4 +1,5 @@
 ## 系统基础
+- [目录约束说明](https://github.com/crcms/crcms/wiki/%E7%9B%AE%E5%BD%95%E7%BA%A6%E6%9D%9F%E8%AF%B4%E6%98%8E)
 - [Handler](https://github.com/crcms/crcms/wiki/Handler%E4%B8%9A%E5%8A%A1%E5%A4%84%E7%90%86%E5%85%A5%E5%8F%A3)
 - [Task](https://github.com/crcms/crcms/wiki/Task%E4%B8%9A%E5%8A%A1%E5%A4%84%E7%90%86)
 - [Hepler](https://github.com/crcms/crcms/wiki/%E5%B8%B8%E7%94%A8%E5%8A%A9%E6%89%8B%E6%96%B9%E6%B3%95)
