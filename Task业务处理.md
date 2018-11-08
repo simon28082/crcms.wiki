@@ -12,7 +12,8 @@ Service模式在小型单应用下会非常棒，但随意应用不断加大，S
 - **只能**被`Handler`,`Job`,`Event`,`Listener`,`Command`调用
 - **一定不可**被`Controller`,`Model`调用
 - 多个`Task`之间**一定不可**相互调用
-- `Swoole Task`也是基于此类规范
+- `Swoole Task` 也是基于此类规范
+- `Task` 不允许被继承
 
 ## 示例
 
