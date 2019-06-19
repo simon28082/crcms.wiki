@@ -12,7 +12,7 @@ Handler是承载所有业务逻辑的入口。
 - 每个Handler只处理一个用例
 - 一定不可调用`Request`。我们提供了数据供给器(`DataProvider`)来传递给Handler需要处理的参数
 - 可以调用Task(分片共用的业务逻辑),Repository,Model
-- 只能被高层调用，如Controller,Command,Job
+- 只能被高层调用，如Controller,Command,Job,Listener,Event
 - 不允许继承，公用的应该调用Task
 ## 示例
 ```
